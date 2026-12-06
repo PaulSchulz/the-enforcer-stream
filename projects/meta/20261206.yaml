@@ -1,0 +1,91 @@
+# [[file:../../../ps-journal/20261206::+begin_src yaml :comments link :tangle "../the-enforcer-stream/projects/meta/20261206.yaml"
+#  - file: 20261206
+#  day: 1746
+#  broadcast: Sat 05 Dec 22:00 EST 2026
+#  duration: {}
+#  title: |
+#  RUSSIA PANICS AMID BLASTS NEAR MOSCOW, IRAN ACTIVATES FORCES IN LEBANON!
+#  Breaking News The Enforcer
+#  morse: |
+#  IRAN IS GETTING A LOT MORE FEISTY QUITE CLEARLY, I THINK WE NEED
+#  SOMEONE TO GET IT DONE WITH. LSA
+#  description: |
+#  Russia has panicked amid major blasts around the Moscow city area, as a
+#  large number of drones have flown into the city area, shutting down the airspace
+#  in the city and striking major factories on the outskirts. Satellite imagery has
+#  also confirmed that the Russian Air Force has sustained immessurable loss at the
+#  Savasleika airfield as it has emerged that an entire 3 MiG-31I and an SU-34 were
+#  all lost in the attack on the airbase. Tonight Ukrainian drones have also
+#  targeted and destroyed two TU-22M3 bombers at an airfield in the Kirov oblast.
+#  Russia is continuing the war under the notion that this winter will be the one
+#  that Ukraine cannot survive, while many western officials understand the war- on
+#  the front- could drag on for many years. Iran has begun a call to arms in
+#  Lebanon, with Hezbollah leaders urging Hezbollah to make a move against the
+#  Lebanese government, and continued unrest has continued. some fear it may even
+#  break out into a full civil war between Hezbollah and thos more loyal to the
+#  government. Iran has also attacked massively the anchorage at Fujairah, with
+#  reports of heavy losses emerging from the area. The Iranians also claimed that
+#  the shootdown of the F-16 was not even theirs it was a US friendly fire
+#  incident. Ukrainian forces][The Enforcer Stream - Day 1746:1]]
+- file: 20261206
+  day: 1746
+  broadcast: Sat 05 Dec 22:00 EST 2026
+  duration: {}
+  title: |
+    RUSSIA PANICS AMID BLASTS NEAR MOSCOW, IRAN ACTIVATES FORCES IN LEBANON!
+    Breaking News The Enforcer
+  morse: |
+    IRAN IS GETTING A LOT MORE FEISTY QUITE CLEARLY, I THINK WE NEED
+    SOMEONE TO GET IT DONE WITH. LSA
+  description: |
+    Russia has panicked amid major blasts around the Moscow city area, as a
+    large number of drones have flown into the city area, shutting down the airspace
+    in the city and striking major factories on the outskirts. Satellite imagery has
+    also confirmed that the Russian Air Force has sustained immessurable loss at the
+    Savasleika airfield as it has emerged that an entire 3 MiG-31I and an SU-34 were
+    all lost in the attack on the airbase. Tonight Ukrainian drones have also
+    targeted and destroyed two TU-22M3 bombers at an airfield in the Kirov oblast.
+    Russia is continuing the war under the notion that this winter will be the one
+    that Ukraine cannot survive, while many western officials understand the war- on
+    the front- could drag on for many years. Iran has begun a call to arms in
+    Lebanon, with Hezbollah leaders urging Hezbollah to make a move against the
+    Lebanese government, and continued unrest has continued. some fear it may even
+    break out into a full civil war between Hezbollah and thos more loyal to the
+    government. Iran has also attacked massively the anchorage at Fujairah, with
+    reports of heavy losses emerging from the area. The Iranians also claimed that
+    the shootdown of the F-16 was not even theirs it was a US friendly fire
+    incident. Ukrainian forces have continued to see progress on the front lines,and
+    stopped Russian advances over the day. A Russian commander has also been
+    dismissed from his position due to using AI to falsely report positive frontline
+    gains.
+
+  youtube:
+    url: https://www.youtube.com/watch?v=76mMkZQ1NW8
+    id: 76mMkZQ1NW8
+
+  map: https://www.google.com/maps/d/viewer?mid=1sMNjjtT1RcXpaIAQndnZxbrM46FVSEo
+        
+  losses:
+    troops:                    1667284((+2667)
+    tanks:                       12543(+9)
+    apc:                         26109(+25)
+    artillery:                   53293(+38)
+    mlrs:                         2330(+2)
+    anti-aircraft:                1797(+1)
+    planes:                        457
+    helicopters:                   356
+    uav:                        633664(+659)
+    ground-robotic-complex:       3306(+3)
+    warships:                       36
+    submarines:                      2
+    vehicles:                   185392(+567)
+    bobcats:                      4995(+1)
+    cruise_missiles:              5301
+
+  loss_summary: |
+    +2667 Personnel is the 4th highest loss
+    +567 Auto & Fuel Tanks ranks 22nd
+    
+  notes: |
+    -
+# The Enforcer Stream - Day 1746:1 ends here
