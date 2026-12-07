@@ -1,0 +1,29 @@
+# [[file:../../../ps-journal/20261208::*The Enforcer Stream - Day 1748][The Enforcer Stream - Day 1748:1]]
+- file: 20261208
+  day: 1748
+    
+  losses:
+    troops:                    1672784(+2667)
+    tanks:                       12543
+    apc:                         26123(+8)
+    artillery:                   53368(+41)
+    mlrs:                         2338(+3)
+    anti-aircraft:                1802(+5)
+    planes:                        457
+    helicopters:                   356
+    uav:                        636621(+1642)
+    ground-robotic-complex:       3319(+8)
+    warships:                       36
+    submarines:                      2
+    vehicles:                   186590(+699)
+    bobcats:                      4999(+2)
+    cruise_missiles:              5326
+
+  loss_summary: |
+    +2667 Personnel is tied at 4th highest
+    +699 Auto & Fuel Tanks is 4th
+    Total land vehicles 766 is 6th highest
+    
+  notes: |
+    -
+# The Enforcer Stream - Day 1748:1 ends here

@@ -1,0 +1,61 @@
+# [[file:../../../ps-journal/20261207::*The Enforcer Stream - Day 1747][The Enforcer Stream - Day 1747:1]]
+- file: 20261207
+  day: 1747
+  broadcast: Sun 06 Dec 22:00 EST 2026
+  duration: {}
+  title: |
+    UKRAINE DECLARES MILITARY OPERATION IN CRIMEA, CHAOS ERUPTS IN MID-EAST!
+    Breaking News The Enforcer
+  morse: |
+    LOOKS LIKE THE UKRAINIANS ARE WORKING ON SOME BIG PLANS HERE IN THE NEAR FUTURE.
+    LLTLSA
+  description: |
+    Ukraine has declared a major campaign to strategically isolate the Crimean
+    peninsula. Ukrainian forces have begun to work towards this as they have been
+    striking and damaging infrastructure leading to Crimea in large ways, making
+    supply shipments to this far-flung region even more difficult in the harsh
+    winter months. Meanwhile chaos has contineud to erupt in the middle east as
+    armed riots have now turned into Hezbollah attempting to seize control of
+    specific parts of the city of Beirut, with the Lebanese military now being
+    deployed even farther in an attempt to restore order. In Saudi Arabia, Riyadh
+    has suffered large damages as Houthi missiles and drones struck famous
+    skycrapers and other buildings in the city. Iran has fired at and amaged more
+    ships in the Strait of Hormuz and Gulf of Oman, while the USS Makin Island has
+    now been redirected to CENTCOM AOR. Russia has contineud to threaten NATO
+    demanding that they withdraw all of their forces from the eastern european NATO
+    countries. Ukraine has hled the line today and inflicted massive losses onto the
+    Russian armed forces.
+    
+  youtube:
+    url: ""https://www.youtube.com/watch?v=NvNkUapruzg
+    id: ""https://www.youtube.com/watch?v=NvNkUapruzg
+
+  map: https://www.google.com/maps/d/viewer?mid=1sMNjjtT1RcXpaIAQndnZxbrM46FVSEo
+
+  fundraiser:
+    charity: Nova Ukraine
+    target: $2000
+    
+  losses:
+    troops:                    1670117(+2293)
+    tanks:                       12543
+    apc:                         26115(+6)
+    artillery:                   53327(+34)
+    mlrs:                         2335(+5)
+    anti-aircraft:                1797
+    planes:                        457
+    helicopters:                   356
+    uav:                        634979(+1315)
+    ground-robotic-complex:       3311(+5)
+    warships:                       36
+    submarines:                      2
+    vehicles:                   185891(+499)
+    bobcats:                      4997(+2)
+    cruise_missiles:              5326(+25)
+
+  loss_summary: |
+    +2293 Personnel is 17th highest
+    
+  notes: |
+    -
+# The Enforcer Stream - Day 1747:1 ends here
