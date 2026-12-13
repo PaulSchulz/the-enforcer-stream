@@ -1,0 +1,56 @@
+# [[file:../../../ps-journal/20261212::*The Enforcer Stream - Day 1753][The Enforcer Stream - Day 1753:1]]
+- file: 20261212
+  day: 1752
+  broadcast: Fri 11 Dec 22:00 EST 2026
+  duration: {}
+  title: |
+    RUSSIA SUFFERS CRIPPLING LOSSES DURING MASSIVE ATTACKS, MOSCOW SHUTDOWN!
+    Breaking News The Enforcer
+  morse: |
+    RUSSIA IS GETTING SUCH HEAVY DAMAGE INFLICTED ALL THE TIME, IT'S FUNNY TO SEE.
+    LLTLSA
+  description: |
+    Russia has suffered crippling losses over today's Ukrainian drone attack
+    that has seen rare aircraft, vital ports, and critical war industries and
+    factories be destroyed in a single wave of attacks. Ukraine has followed up the
+    massvie successes with another drone attack which has now shut down Moscow
+    airspace as Russia attempts to shoot down the drones. Russia has also reportedly
+    lost a Ka-52, a TU-95 and a Pantsir S1 in a singular attack today, although
+    Russia has not announced the loss of the TU-95 yet. Russian attacks have been
+    conducted throughout the day against Ukraine, with a massacre being conducted in
+    Zaporizhzhia. Ukrainian forces also held the lines and stopped all advances over
+    the day. IRGC forces have been conducting massive attacks throughout the day
+    against Merchant shipping, while the unrest in Lebanon has continued. The US was
+    also hit with further cyberattacks over the course of the day.
+
+  youtube:
+    url: https://www.youtube.com/watch?v=m3R_DpWkEIM
+    id: m3R_DpWkEIM
+
+  map: https://www.google.com/maps/d/viewer?mid=1LzG4avBe5L3K9v9i1qrnO1sQ9NdIg0g
+        
+  losses:
+    troops:                    1680914(+2275)
+    tanks:                       12550
+    apc:                         26188(+19)
+    artillery:                   53519(+33)
+    mlrs:                         2345(+4)
+    anti-aircraft:                1807(+2)
+    planes:                        457
+    helicopters:                   356
+    uav:                        640337(+1210)
+    ground-robotic-complex:       3348(+9)
+    warships:                       36
+    submarines:                      2
+    vehicles:                   188669(+661)
+    bobcats:                      5011(+5)
+    cruise_missiles:              5326
+
+  loss_summary: |
+    +2275 Personnel is 20th highest
+    +661 Auto & Fuel Tanks is 8th
+    Total land vehicles = 733 is 12th highest
+    
+  notes: |
+    -
+# The Enforcer Stream - Day 1753:1 ends here
