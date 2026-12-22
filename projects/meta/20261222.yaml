@@ -1,0 +1,27 @@
+# [[file:../../../ps-journal/20261222::*The Enforcer Stream - Day 1762][The Enforcer Stream - Day 1762:1]]
+- file: 20261222
+  day: 1762
+
+  losses:
+    troops:                    1698574(+1950)
+    tanks:                       12568(+1)
+    apc:                         26372(+6)
+    artillery:                   53832(+25)
+    mlrs:                         2362(+1)
+    anti-aircraft:                1822(+2)
+    planes:                        457
+    helicopters:                   356
+    uav:                        650874(+972)
+    ground-robotic-complex:       3413(+5)
+    warships:                       36
+    submarines:                      2
+    vehicles:                   192683(+353)
+    bobcats:                      5051(+5)
+    cruise_missiles:              5360
+
+  loss_summary: |
+    -
+    
+  notes: |
+    -
+# The Enforcer Stream - Day 1762:1 ends here
