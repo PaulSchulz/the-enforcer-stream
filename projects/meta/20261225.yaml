@@ -1,0 +1,27 @@
+# [[file:../../../ps-journal/20261225::*The Enforcer Stream - Day 1765][The Enforcer Stream - Day 1765:1]]
+- file: 20261225
+  day: 1765
+
+  losses:
+    troops:                    1703459(+1448)
+    tanks:                       12610(+33)
+    apc:                         26526(+52)
+    artillery:                   53902(+17)
+    mlrs:                         2363
+    anti-aircraft:                1822
+    planes:                        457
+    helicopters:                   356
+    uav:                        653970(+990)
+    ground-robotic-complex:       3420(+3)
+    warships:                       36
+    submarines:                      2
+    vehicles:                   193446(+164)
+    bobcats:                      5058
+    cruise_missiles:              5397(+37)
+
+  loss_summary: |
+    +33 Tanks is 7th highest and highest since 18 Dec 2023.
+    
+  notes: |
+    No live stream due to Christmas Holiday.
+# The Enforcer Stream - Day 1765:1 ends here
