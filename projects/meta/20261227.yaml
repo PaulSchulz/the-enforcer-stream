@@ -1,0 +1,27 @@
+# [[file:../../../ps-journal/20261227::*The Enforcer Stream - Day 1767][The Enforcer Stream - Day 1767:1]]
+- file: 20261227
+  day: 1767
+    
+  losses:
+    troops:                    1705641(+1015)
+    tanks:                       12617(+3)
+    apc:                         26542(+7)
+    artillery:                   53912(+6)
+    mlrs:                         2363
+    anti-aircraft:                1825(+1)
+    planes:                        457
+    helicopters:                   356
+    uav:                        655012(+590)
+    ground-robotic-complex:       3422(+1)
+    warships:                       36
+    submarines:                      2
+    vehicles:                   193743(+155)
+    bobcats:                      5065
+    cruise_missiles:              5397
+
+  loss_summary: |
+    -
+    
+  notes: |
+    No live stream due to Christmas Holiday break.
+# The Enforcer Stream - Day 1767:1 ends here
