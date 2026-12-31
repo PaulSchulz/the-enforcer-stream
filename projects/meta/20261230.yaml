@@ -28,7 +28,7 @@
     url: https://www.youtube.com/watch?v=rTw3DLsI3Ls
     id: rTw3DLsI3Ls
 
-  map: ""https://www.google.com/maps/d/viewer?entry=yt&mid=1nTaGkcRiElA_TuJk6nZCXIGzTlXz_80&ll=42.24308157470426%2C36.42016586598917&z=3
+  map: https://www.google.com/maps/d/viewer?mid=1nTaGkcRiElA_TuJk6nZCXIGzTlXz_80
   
   losses:
     troops:                    1711000(+1614)
