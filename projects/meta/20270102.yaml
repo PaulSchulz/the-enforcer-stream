@@ -1,0 +1,50 @@
+# [[file:../../../ps-journal/20270102::*The Enforcer Stream - Day 1773][The Enforcer Stream - Day 1773:1]]
+- file: 20270102
+  day: 1773
+  broadcast: Fri 01 Jan 17:45 EST 2027
+  duration: {}
+  title: |
+    IRAN UNDER HUGE ATTACKS AS WAR RESTARTS; MAJOR MILITARY OPERATION ACTIVE!
+    Breaking News The Enforcer
+  morse: |
+    IRAN GOT A LITTLE BIT OF THOSE NEW YEAR'S FIREWORKS. WOW, WHAT A SHOW!
+    LLTLSA
+  description: |
+    Coalition forces have begun a large strike campaign against the Islamic
+    Republic, with explosions first being reported out of Mashhad. Dozens of tankers
+    are currently airborne, and others are etnering the region. Us communications
+    and AWACS aircraft. reports have also emerged that air defenses have been firing
+    over Tehran as the air defenses are on high alert throughout Iran, and the
+    Iranian regime has threatened the US that any strikes will be met with an
+    overwhelming response. We will be covering these events as they unfold live on
+    air.
+
+  youtube:
+    url: https://www.youtube.com/watch?v=-ORy2Mkyuqw
+    id: -ORy2Mkyuqw
+
+  map: https://www.google.com/maps/d/viewer?mid=1vfBoywjdelU8XhQxnPWpU3A0pJk9cQ0
+        
+  losses:
+    troops:                    1715836(+759)
+    tanks:                       12630
+    apc:                         26635(+3)
+    artillery:                   54031(+9)
+    mlrs:                         2370
+    anti-aircraft:                1827
+    planes:                        458
+    helicopters:                   356
+    uav:                        660385(+816)
+    ground-robotic-complex:       3461(+6)
+    warships:                       36
+    submarines:                      2
+    vehicles:                   195538(+152)
+    bobcats:                      5081(+2)
+    cruise_missiles:              5437
+
+  loss_summary: |
+    Holiday ceasefire +759 Personnel is lowest since Mar 2026
+    
+  notes: |
+    Stream went early with breaking news.
+# The Enforcer Stream - Day 1773:1 ends here
